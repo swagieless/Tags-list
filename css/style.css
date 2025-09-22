@@ -1,0 +1,42 @@
+body {
+    color: olive;
+    background-color: whitesmoke;
+    font-family: "Arial", "sans-serif";
+    font-size: 20px;
+}
+
+header {
+    color: whitesmoke;
+    background-color: whitesmoke;
+    margin: 20px auto;
+    padding: 40px 40px 40px 40px;
+    border-color: rgb(127, 255, 0);
+    border-style: solid;
+    border-radius: 64px;
+    box-shadow: 5px 5px 10px rgb(127, 255, 0, 5);
+}
+
+#format {
+    background-color: whitesmoke;
+}
+
+h, i, del {
+    background-color: beige;
+}
+
+.main_title {
+    color: olive;
+    font-size: 50px;
+}
+
+.site_menu {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin: 20px;
+}
+
+.site_menu li {
+    padding: 20px;
+
+}
